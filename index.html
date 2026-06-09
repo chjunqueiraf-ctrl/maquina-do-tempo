@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0014">
+<title>CHRONO-LINK v1.986</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="space" aria-hidden="true">
+  <div class="nebula nebula-a"></div>
+  <div class="nebula nebula-b"></div>
+  <div class="nebula nebula-c"></div>
+  <div class="stars stars-far"></div>
+  <div class="stars stars-mid"></div>
+  <div class="stars stars-near"></div>
+</div>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="flash" id="flash" aria-hidden="true"></div>
+
+<button id="muteBtn" class="mute" aria-label="Alternar som">♪</button>
+
+<main>
+
+  <!-- ============ BOOT / CONVITE ============ -->
+  <section class="screen active" id="screen-boot">
+    <div class="terminal">
+      <pre id="bootLog" aria-live="polite"></pre>
+      <div class="prompt-block" id="promptBlock" hidden>
+        <p class="prompt-q">> VIAJAR PARA O PASSADO?</p>
+        <button class="neon-btn" id="startBtn">[ SIM ]</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WARP / ANIMAÇÃO ============ -->
+  <section class="screen" id="screen-warp">
+    <canvas id="warpCanvas"></canvas>
+    <div class="hud">
+      <div class="hud-label">> RECUANDO LINHA TEMPORAL</div>
+      <div class="year-readout" id="yearReadout">2026</div>
+      <div class="hud-bar"><div class="hud-bar-fill" id="hudBar"></div></div>
+      <div class="hud-foot" id="hudFoot">> SINCRONIZANDO...</div>
+    </div>
+  </section>
+
+  <!-- ============ CHEGADA ============ -->
+  <section class="screen" id="screen-arrival">
+    <h1 class="title glitch" data-text="CONEXÃO ESTABELECIDA">CONEXÃO ESTABELECIDA</h1>
+    <div class="photos blurred" id="photos"></div>
+    <button class="neon-btn" id="revealBtn" hidden>CLIQUE PARA REVISITAR SEU ANO DE 2021</button>
+    <button class="neon-btn small" id="againBtn" hidden>↻ VIAJAR DE NOVO</button>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
